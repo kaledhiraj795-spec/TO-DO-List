@@ -1,0 +1,30 @@
+{
+  "name": "to-do-list",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "todo": "tsx src/cli.ts",
+  "test": "jest"
+}
+  ,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaledhiraj795-spec/TO-DO-List.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kaledhiraj795-spec/TO-DO-List/issues"
+  },
+  "homepage": "https://github.com/kaledhiraj795-spec/TO-DO-List#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.11",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
